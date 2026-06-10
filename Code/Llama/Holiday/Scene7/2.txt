@@ -1,0 +1,24 @@
+"""### Instruction: 
+The prompt below is a question to answer, a task to complete, or a conversation to respond to; decide which and write an appropriate response. Do not repeat any information from the above Response.   
+
+Stick strictly to the following format including special characters, don't add other formatting or generate anything outside of the context of the script:  
+Skinner: [emotion] "speech"  
+Chalmers: [emotion] "speech"  
+Skinner: [emotion] "speech"  
+Ensure the emotion is within [] brackets   
+
+### Prompt:  
+Continue writing a script for an AI generated tv show. do not repeat the above.   
+    
+The next scene to generate is as follows; 
+Skinner and Chalmers are now outside, Chalmers remarks on the house burning down, skinner insists it's just a PHENOMENA . 
+
+improvise a long funny story relating to SUBJECT . 
+
+End with goodbyes  
+    
+Write the whole scene dialogue. Don't write actions, only the dialogue and emotion.  
+It is essential there is at least 5 lines of dialogue. 
+
+In this scene there is both Skinner and Chalmers talking.  
+### Response:  """

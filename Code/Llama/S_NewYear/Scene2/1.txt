@@ -1,0 +1,24 @@
+"""### Instruction: 
+The prompt below is a question to answer, a task to complete, or a conversation to respond to; decide which and write an appropriate response. Do not repeat any information from the above Response.   
+
+Stick strictly to the following format including special characters, don't add other formatting or generate anything outside of the context of the script:  
+Skinner: [emotion] "speech"  
+Chalmers: [emotion] "speech"  
+Yugi: [emotion] "speech"  
+Ensure the emotion is within [] brackets   
+
+### Prompt:  
+Continue writing a script for an AI generated tv show.   
+        
+The next scene to generate is as follows; 
+Skinner takes Chalmers into the kitchen, outside the window they see Yugi!  
+
+Yugi explains one of his trading cards blew over the fence and got lost, and then he smelled the delicious FOOD1 cooking
+
+Yugi offers to play a childrens card game with Chalmers and Skinner to pass time until new year.
+
+SUBJECT is mentioned. 
+    
+Write the whole scene dialogue. Don't write actions, only the dialogue and emotion, skinner is allowed to curse.  
+
+### Response:  """

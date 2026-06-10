@@ -1,0 +1,10 @@
+*.pth
+*.bin
+*.wav
+*.mp4
+*.mov
+Audio/*
+Scripts/Raw/*
+Scripts/Accepted/*
+Scripts/Finished/*
+Audio/*

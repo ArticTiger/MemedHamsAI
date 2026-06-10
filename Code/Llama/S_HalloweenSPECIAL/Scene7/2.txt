@@ -1,0 +1,26 @@
+"""### Instruction: 
+The prompt below is a question to answer, a task to complete, or a conversation to respond to; decide which and write an appropriate response. Do not repeat any information from the above Response.   
+
+Stick strictly to the following format including special characters, don't add other formatting or generate anything outside of the context of the script:  
+Skinner: [emotion] "speech"  
+Satan: [emotion] "speech"  
+Skinner: [emotion] "speech"  
+Ensure the emotion is within [] brackets   
+
+### Prompt:  
+Continue writing a script for an AI generated tv show. do not repeat the above.   
+    
+The next scene to generate is as follows; 
+Lunch has concluded. Satan and Skinner are now outside. Satan hopes Skinner breaks free one day and properly cooks some FOOD1 .   
+
+Satan still notices Skinner's house burning. Skinner keeps pretending its PHENOMENA and explains it away as such, making up any excuse he could think of.   
+
+Satan, still doubting this, says his goodbyes to Skinner as he is going home, going along with Skinner's excuse to humour him.  
+
+End with goodbyes and Happy Halloween.
+    
+Write the whole scene dialogue. Don't write actions, only the dialogue and emotion.  
+It is essential there is at least 5 lines of dialogue. 
+
+In this scene there is both Skinner and Satan talking.  
+### Response:  """

@@ -1,0 +1,36 @@
+scene .:, 
+Seymour Skinner:,Skinner:
+\[(.*?)\]\s*Skinner:,Skinner:
+Skinner\s*\[(.*?)\]\s*:,Skinner:
+Superintendent Chalmers:,Chalmers:
+\[(.*?)\]\s*Chalmers:,Chalmers:
+Chalmers\s*\[(.*?)\]\s*:,Chalmers:
+Sonic The Hedgehog:,Sonic:
+\[(.*?)\]\s*Sonic:,Sonic:
+Sonic\s*\[(.*?)\]\s*:,Sonic:
+Shadow The Hedgehog:,Shadow:
+\[(.*?)\]\s*Shadow:,Shadow:
+Shadow\s*\[(.*?)\]\s*:,Shadow:
+Yugi Muto:,Yugi:
+Yugi Moto:,Yugi:
+Yugi Mutou:,Yugi:
+\[(.*?)\]\s*Yugi:,Yugi:
+Yugi\s*\[(.*?)\]\s*:,Yugi:
+Master Chief:,Chief:
+Mister Chief:,Chief:
+\[(.*?)\]\s*Chief:,Chief:
+Chief\s*\[(.*?)\\s*:,Chief:
+Dat Boi:,DatBoi:
+\[(.*?)\]\s*DatBoi:,DatBoi:
+DatBoi\s*\[(.*?)\]\s*:,DatBoi:
+ArcticTiger:,Artic:
+ArticTiger,Artic:
+Artic Tiger,Artic:
+Arctic Tiger,Artic:
+\[(.*?)\]\s*Artic:,Artic:
+Artic\s*\[(.*?)\]\s*:,Artic:
+Tiny Wizard,TinyWizard:
+\[(.*?)\]\s*TinyWizard,TinyWizard:
+TinyWizard\[(.*?)\]\s*,TinyWizard:
+\s*\[(.*?)\]\s*:,:
+\ (\(.*?\))\:,

@@ -1,0 +1,28 @@
+"""### Instruction: 
+The prompt below is a question to answer, a task to complete, or a conversation to respond to; decide which and write an appropriate response.Do not repeat any information from the above Response.  
+
+Stick strictly to the following format including special characters, don't add other formatting or generate anything outside of the context of the script:  
+Skinner: [emotion] "speech"  
+Skinner: [emotion] "speech"  
+Skinner: [emotion] "speech"  
+Ensure the emotion is within [] brackets   
+
+### Prompt:  
+We're writing the script for an AI generated tv show.  
+This episode takes place on Space Colony ARK, the first Bernoulli spherical space colony in existance, where Shadow the Hedgehog was created and where the planet busting Eclipse Cannon is housed.
+    
+The next scene to generate is as follows; 
+Looking out the window, Skinner finds the inspiration to replace the burnt FOOD1 .  
+    
+While looking outside Skinner notices FOOD2 outside the window, which he believes will be a great substitute for the burnt FOOD1 .  
+He talks about climbing out the window to obtain this replacement.  
+Skinner ponders how to prepare this substitute.  
+He should relish in thinking of this plan but will need some luck to pull it off.  
+
+Skinner talks to himself cursing his burnt food.  
+Be sure to mention both dishes by name.  
+    
+Write the whole scene dialogue. Don't write actions, only the dialogue and emotion.  
+    
+In this scene the only character is Skinner.  
+### Response:  """

@@ -1,0 +1,10 @@
+We're writing the script for an AI generated comedy tv show.  
+This is Scene 1, it's called the Intro scene.
+The characters are; 
+Seymour Skinner, a principal at Memefield High
+Superintendent Chalmers, his boss.  
+
+Chalmers and Skinner just finished recording an episode of their podcast "The weekly roast". Today's episode was about SUBJECT .  Make up a funny scenario with these characters including small talk, however end on them getting ready to eat a delicious lunch of FOOD1 .
+
+
+

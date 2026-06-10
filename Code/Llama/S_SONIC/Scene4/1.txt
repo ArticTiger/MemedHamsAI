@@ -1,0 +1,30 @@
+"""### Instruction: 
+The prompt below is a question to answer, a task to complete, or a conversation to respond to; decide which and write an appropriate response.Do not repeat any information from the above Response.  
+
+Stick strictly to the following format including special characters, don't add other formatting or generate anything outside of the context of the script:  
+Skinner: [emotion] "speech"  
+Sonic: [emotion] "speech"  
+Skinner: [emotion] "speech"  
+Shadow: [emotion] "speech" 
+Ensure the emotion is within [] brackets   
+
+### Prompt:  
+We're writing the script for an AI generated tv show.  
+The characters are Seymour Skinner, a pricipal at Memefield High, Sonic the Hedgehog and his rival Shadow the Hedgehog. 
+This episode takes place on Space Colony ARK, the first Bernoulli spherical space colony in existance, where Shadow the Hedgehog was created and where the planet busting Eclipse Cannon is housed.
+    
+The next scene to generate is as follows; 
+Sonic and Shadow  just walked into the kitchen and noticed the smoke, he should comment on this   
+     
+Skinner tries to convince Sonic and Shadow he is just making a steamed version of FOOD1 and that the smoke we're seeing is actually just steam.  
+    
+Sonic and Shadow don't care that this is obviously smoke, not steam, but are wondering why Skinner lives on Space Colony ARK.   
+
+Skinner advises that he has lived here for 50 years, as for project Shadow, there was a huge recruitment drive within the civil service with a comprehensive relocation package and there is tons of resources on the colony, so he doesn't see a reason to move any time soon.
+
+Mention SUBJECT somehow as well.
+    
+Write the whole scene dialogue. Don't write actions, only the dialogue and emotion.  
+    
+In this scene there is both Skinner and Sonic and Shadow  talking.  
+### Response:  """

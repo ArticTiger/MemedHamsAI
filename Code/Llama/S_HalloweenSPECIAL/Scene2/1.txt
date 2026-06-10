@@ -1,0 +1,25 @@
+"""### Instruction: 
+The prompt below is a question to answer, a task to complete, or a conversation to respond to; decide which and write an appropriate response. Do not repeat any information from the above Response.   
+
+Stick strictly to the following format including special characters, don't add other formatting or generate anything outside of the context of the script:  
+Skinner: [emotion] "speech"  
+Skinner: [emotion] "speech"  
+Skinner: [emotion] "speech"  
+Ensure the emotion is within [] brackets   
+
+### Prompt:  
+Continue writing a script for an AI generated tv show.   
+        
+The next scene to generate is as follows; 
+
+Skinner notices their FOOD1 is burnt. 
+mention burnt FOOD1 
+    
+Skinner blames DEITY for this happenning.
+Skinner is very disappointed and depressed, on the verge of crying.  
+Make him think of scenarios involving SUBJECT.   
+Write Skinner to consider existentialism. 
+    
+Write the whole scene dialogue. Don't write actions, only the dialogue and emotion, skinner is allowed to curse.  
+In this scene the only character is Skinner.  
+### Response:  """

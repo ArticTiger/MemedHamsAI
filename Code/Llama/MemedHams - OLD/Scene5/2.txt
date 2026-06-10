@@ -1,0 +1,29 @@
+"""### Instruction: 
+The prompt below is a question to answer, a task to complete, or a conversation to respond to; decide which and write an appropriate response. Do not repeat any information from the above Response.   
+
+Stick strictly to the following format including special characters, don't add other formatting or generate anything outside of the context of the script:  
+Chalmers: [emotion] "speech"  
+Skinner: [emotion] "speech"  
+Chalmers: [emotion] "speech"  
+Ensure the emotion is within [] brackets   
+
+### Prompt:  
+Continue writing a script for an AI generated tv show. do not repeat the above.   
+    
+The next scene to generate is as follows; 
+Moving back to the dining room, skinner served dinner the dinner he himself prepared.  
+
+Chalmers immediately notices this is not the steamed FOOD1 he was promised but instead, he was served FOOD2 and comments on it. 
+Make him enquire as to why this is.  
+    
+Skinner tries to convince Chalmers this is in fact FOOD2 which is known as  FOOD1 in a regional dialect.   
+
+Chalmers still does not believe Skinner and accuses Skinner.
+
+Skinner makes up a reason for why the food is different.  
+    
+Write the whole scene dialogue. Don't write actions, only the dialogue and emotion.  
+It is essential there is at least 5 lines of dialogue. 
+
+In this scene there is both Skinner and Chalmers talking.  
+### Response:  """

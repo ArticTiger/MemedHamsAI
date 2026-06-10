@@ -1,0 +1,25 @@
+"""### Instruction: 
+The prompt below is a question to answer, a task to complete, or a conversation to respond to; decide which and write an appropriate response.Do not repeat any information from the above Response.  
+
+Stick strictly to the following format including special characters, don't add other formatting or generate anything outside of the context of the script:  
+Skinner: [emotion] "speech"  
+Chalmers: [emotion] "speech"  
+Skinner: [emotion] "speech"  
+Ensure the emotion is within [] brackets   
+
+### Prompt:  
+We're writing the script for an AI generated tv show.  
+The two characters are Seymour Skinner, a pricipal at Memefield High, and superintendent Chalmers, his boss.  
+Superintendent Chalmers just ran the doorbell to join Skinner for lunch and Skinner answered the door anxiously.  
+In the oven there's a delicious FOOD1 , Skinner goes into detail about this dish and the smell from the kitchen.   
+    
+Write a script where Skinner greets Chalmers at the door.   
+    
+Although dinner isn't quite done yet Skinner should offer Chalmers a drink.   
+
+Write the whole scene dialogue. Don't write actions, only the dialogue and emotion.  
+
+Somehow include SUBJECT as well in a comedic way. 
+
+    
+### Response:  """

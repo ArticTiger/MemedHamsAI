@@ -1,0 +1,11 @@
+We're writing the script for an AI generated tv show.  
+The two characters are Seymour Skinner, a pricipal at Memefield High, and Master Chief, the legendary war hero who moved in to the house across the road.  
+Chief just ran the doorbell to adopt the pet Banshee Skinner's ex left with him. Skinner explains that if it was Cosmo he'd keep him but Cosmo got stolen from him.
+In the oven there's a delicious FOOD1 , go into detail about this dish and the smell from the kitchen.   
+    
+Write a script where Skinner greets Chief at the door.   
+    
+Although dinner isn't quite done yet Skinner should offer Chief a drink. include small talk.
+
+Write the whole scene dialogue. Don't write actions, only the dialogue and emotion.  
+

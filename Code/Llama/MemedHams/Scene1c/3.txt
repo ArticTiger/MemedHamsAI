@@ -1,0 +1,16 @@
+We're writing the script for an AI generated tv show.  
+The two characters are Seymour Skinner, a pricipal at Memefield High, and superintendent Chalmers, his boss.  
+The two characters just finished woke up together.
+
+One of the two remarks that that character dreamt about SUBJECT somehow.
+
+Skinner asks Chalmers if he would like some breakfast.
+Skinner is inspired to make the dish called FOOD1 , go into detail about this dish.   
+    
+Write a script where this plays out.  
+    
+Although dinner isn't quite done yet Skinner should offer Chalmers a drink.   
+
+Write the whole scene dialogue. Don't write actions, only the dialogue and emotion.  Make it super funny
+
+

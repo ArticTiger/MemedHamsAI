@@ -1,0 +1,16 @@
+We're writing the script for an AI generated tv show.  
+The two characters are Seymour Skinner, a pricipal at Memefield High, and superintendent Chalmers, his boss.  
+The two characters just finished recording a podcast called the weekly roast and comment on that episode.
+
+One of the two remarks how SUBJECT was a fun thing to talk about and goes in depth on it.
+
+Skinner asks Chalmers if he would like to stay for lunch.
+In the oven there's a delicious FOOD1 , go into detail about this dish and the smell from the kitchen.   
+    
+Write a script where this plays out.  
+    
+Although dinner isn't quite done yet Skinner should offer Chalmers a drink.   
+
+Write the whole scene dialogue. Don't write actions, only the dialogue and emotion.  
+
+

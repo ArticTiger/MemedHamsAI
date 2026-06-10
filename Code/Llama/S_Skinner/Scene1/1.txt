@@ -1,0 +1,13 @@
+We're writing the script for an AI generated tv show.  
+The two characters are Seymour Skinner, a pricipal at Memefield High, and the God Cube in his  loft.
+    
+Write a scene where Skinner, in his loft asks Cube for advice on his evil twin who took his dogs, as Seymour doesn't know who this person is as he was raised a single child. 
+
+Cube should not explicitly answer Skinner's question, instead the scene ends in Cube suggesting that if the  FOOD1 is still cooking Cube can show Skinner who his evil twin is instead.
+
+Skinner agrees.
+
+Write the whole scene dialogue. Don't write actions, only the dialogue and emotion.  
+
+Somehow include SUBJECT as well in a comedic way. 
+

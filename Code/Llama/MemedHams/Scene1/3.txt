@@ -1,0 +1,12 @@
+We're writing the script for an AI generated tv show.  
+The two characters are Seymour Skinner, a pricipal at Memefield High, and superintendent Chalmers, his boss.  
+Superintendent Chalmers just rang the doorbell to join Skinner for lunch and Skinner answered the door excitedly.  
+In the oven there's a delicious FOOD1 , Skinner goes into detail about this dish.
+    
+Write a script where Skinner greets Chalmers at the door of his house.
+    
+Although dinner isn't quite done yet Skinner should offer Chalmers a drink.   
+
+Write the whole scene dialogue. Don't write actions, only the dialogue and emotion.  
+
+Somehow include SUBJECT as well in a comedic way. 
